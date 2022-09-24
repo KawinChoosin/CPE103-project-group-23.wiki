@@ -1,1 +1,1 @@
-# [TOKPLA](https://scratch.mit.edu/projects/736411728)click here to go to scratch game
+# CLICK[TOKPLA](https://scratch.mit.edu/projects/736411728)TO PLAY
