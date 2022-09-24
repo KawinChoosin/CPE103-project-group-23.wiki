@@ -1,0 +1,3 @@
+### นายกวิน ชูสิน <เจ>
+![308837869_800819517647683_7474239928582946262_n (1)](https://user-images.githubusercontent.com/110968575/192107052-6247fc2f-3f5c-423e-9efc-470ba75c4cea.jpg)
+หน้าที่เป็นmanagerเเละprogrammerหลักของกลุ่ม 
