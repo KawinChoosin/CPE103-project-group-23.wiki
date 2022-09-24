@@ -10,6 +10,9 @@
 ![image](https://user-images.githubusercontent.com/110968575/192104938-0325e0d5-2714-487d-8978-abed88da45f1.png)
 * หากได้รับคะเเนนมากกว่าเงื่อนไขที่กำหนดซึ่งก็คือ30คะเเนนระดับความยากต่างๆจะปล็ดล็อกตามลำดับ
 ![image](https://user-images.githubusercontent.com/110968575/192105259-00c00fe9-20ac-43b7-89e1-7a68521718c5.png)
+* เมื่อผู้เล่นเล่นไปเรื่อยๆจะมีคำถามพิเศษออกมา ให้ใช้เมาส์เลือกตอบบริเวณabcdด้านหน้า
+![image](https://user-images.githubusercontent.com/110968575/192107839-7fb1cb9d-58db-41c9-9bcc-cbb1559a1bc1.png)
+
 
 
 
