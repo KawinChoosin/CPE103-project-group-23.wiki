@@ -1,4 +1,3 @@
-# GAMEPLAYเเละคะเเนนในเเต่ละระดับ
 ## * EASY
 ![1](https://user-images.githubusercontent.com/110968575/192106203-9ba61a3d-b125-4361-9b9e-9c926f7cff55.png)
 ## * MEDIUM
