@@ -1,4 +1,4 @@
-### HOW TO PLAY!
+
  ![image](https://user-images.githubusercontent.com/110968575/192104462-1d7d58a9-529d-4c36-a77f-2c99de2aeab5.png)
 * นี้คือหน้าหลักเมื่อกดปุ่มstart gameก็จะไปโผล่หน้าถัดไปซึ่งจะเป็นหน้าที่บันทึกคะเเนนสูงสุดดังภาพด้านล่าง
 ![image](https://user-images.githubusercontent.com/110968575/192104549-5c8455e1-e97f-4ff2-8083-61dadb73bfcf.png)
