@@ -16,3 +16,10 @@
 หน้าที่เป็น programmer ของกลุ่ม
 
 
+
+### นายนพพล นันเปียง <อ๋อง>
+
+![image](https://user-images.githubusercontent.com/110972175/192635108-9d439a09-528a-40d1-b252-a5aca3f82543.png)
+
+
+หน้าที่เป็น tester และDesigner ของกลุ่ม 
